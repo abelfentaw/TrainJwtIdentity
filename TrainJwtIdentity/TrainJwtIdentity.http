@@ -1,0 +1,6 @@
+@TrainJwtIdentity_HostAddress = http://localhost:5130
+
+GET {{TrainJwtIdentity_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
